@@ -2,6 +2,10 @@
 
 Carta digital de Glade · cocktails, champagne, vinos y tapas.
 
+🔗 **[cartabarglade.es](https://www.cartabarglade.es)**
+
+<a href="https://www.cartabarglade.es"><img src="vista-previa.jpg" alt="Carta digital de Glade Cocktail Bar en el móvil" width="100%"></a>
+
 ## Qué incluye
 
 - Carta por secciones
